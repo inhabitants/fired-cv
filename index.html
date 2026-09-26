@@ -243,6 +243,13 @@
   .memo small{ display:block; margin-top:26px; font:500 12.5px/1.4 var(--mono); color:var(--muted); }
   .memo .stamp{ right:38px; bottom:44px; font-size:clamp(1.4rem,2.6vw,2rem); transform:rotate(9deg); opacity:.85; }
   .memo-sec .memo.in .stamp{ animation:slam2 .5s .5s cubic-bezier(.3,1.4,.5,1) both; }
+
+  /* ============================ FILM ============================ */
+  .film-sec{ padding:24px 0 8px; }
+  .film-sec h2{ max-width:none; }
+  .film{ position:relative; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:var(--paper-2);
+         border:1px solid var(--line); box-shadow:0 30px 70px -30px rgba(20,19,16,.35); }
+  .film video{ position:absolute; inset:0; width:100%; height:100%; display:block; }
   @keyframes slam2{ 0%{ opacity:0; transform:rotate(9deg) scale(2.2);} 100%{ opacity:.85; transform:rotate(9deg) scale(1);} }
 
   /* --- before / after --- */
@@ -532,6 +539,18 @@
         <small lang="pt">Nome e foto são fictícios. A história não.</small>
         <div class="stamp" aria-hidden="true">PAID BACK</div>
       </article>
+    </div>
+  </section>
+
+  <!-- ============================ FILM ============================ -->
+  <section class="film-sec" id="film">
+    <div class="wrap">
+      <p class="kicker"><span lang="en">15 seconds</span><span lang="pt">15 segundos</span></p>
+      <h2><span lang="en">The whole thing, in fifteen seconds.</span><span lang="pt">Tudo isso em quinze segundos.</span></h2>
+      <div class="film reveal">
+        <video lang="en" controls muted loop playsinline preload="none" poster="site/video/fired-cv-intro-en.jpg" data-src="site/video/fired-cv-intro-en.mp4" aria-label="fired.cv in 15 seconds"></video>
+        <video lang="pt" controls muted loop playsinline preload="none" poster="site/video/fired-cv-intro-pt.jpg" data-src="site/video/fired-cv-intro-pt.mp4" aria-label="fired.cv em 15 segundos"></video>
+      </div>
     </div>
   </section>
 
@@ -932,6 +951,18 @@ Content Analyst</pre>
     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
   }), { threshold: .18 });
   document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  // ---------------------------------------------------------------- film
+  // Only the language on screen downloads and plays, and only while it is in view.
+  // The hidden one never intersects, so switching language hands the play over.
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fio = new IntersectionObserver((entries) => entries.forEach(({ target: v, isIntersecting }) => {
+    if (isIntersecting) {
+      if (!v.getAttribute('src')) v.src = v.dataset.src;
+      if (!still) v.play().catch(() => {});
+    } else if (!v.paused) v.pause();
+  }), { threshold: .4 });
+  document.querySelectorAll('.film video').forEach((v) => fio.observe(v));
 
   // In-page links: with the <base> tag, "#how" would point at /fired-cv/#how and reload.
   document.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => {

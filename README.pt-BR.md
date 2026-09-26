@@ -13,6 +13,10 @@
 >
 > *Nome, foto e detalhes são fictícios. A história não.*
 
+<a href="https://sapiensinteticos.com/fired-cv?lang=pt#film"><img src="site/video/fired-cv-intro-pt.jpg" alt="fired.cv em 15 segundos: Demissão pela IA. Currículo pela IA." width="100%"></a>
+
+**[Assiste em 15 segundos](https://sapiensinteticos.com/fired-cv?lang=pt#film)**, com som.
+
 <p>
   <img src="examples/sidebar.png" width="49%" alt="Exemplo de currículo em duas colunas com barra lateral laranja e foto">
   <img src="examples/classic.png" width="49%" alt="Exemplo de currículo em coluna única">

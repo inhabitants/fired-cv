@@ -13,6 +13,10 @@
 >
 > *Name, photo and details are fictional. The story isn't.*
 
+<a href="https://sapiensinteticos.com/fired-cv#film"><img src="site/video/fired-cv-intro-en.jpg" alt="fired.cv in 15 seconds: Fired by AI. CV by AI." width="100%"></a>
+
+**[Watch it in 15 seconds](https://sapiensinteticos.com/fired-cv#film)**, sound on.
+
 <p>
   <img src="examples/sidebar.png" width="49%" alt="Two-column resume example with an orange sidebar and a photo">
   <img src="examples/classic.png" width="49%" alt="Single-column resume example">
