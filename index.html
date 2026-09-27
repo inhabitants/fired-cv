@@ -250,6 +250,13 @@
   .film{ position:relative; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:var(--paper-2);
          border:1px solid var(--line); box-shadow:0 30px 70px -30px rgba(20,19,16,.35); }
   .film video{ position:absolute; inset:0; width:100%; height:100%; display:block; }
+  /* the vertical cut is for phones; the language switch still hides the other language */
+  .film .v916{ display:none; }
+  @media (max-width: 640px){
+    .film{ aspect-ratio:9/16; }
+    .film .v169{ display:none; }
+    .film .v916{ display:block; }
+  }
   @keyframes slam2{ 0%{ opacity:0; transform:rotate(9deg) scale(2.2);} 100%{ opacity:.85; transform:rotate(9deg) scale(1);} }
 
   /* --- before / after --- */
@@ -548,8 +555,10 @@
       <p class="kicker"><span lang="en">15 seconds</span><span lang="pt">15 segundos</span></p>
       <h2><span lang="en">The whole thing, in fifteen seconds.</span><span lang="pt">Tudo isso em quinze segundos.</span></h2>
       <div class="film reveal">
-        <video lang="en" controls muted loop playsinline preload="none" poster="site/video/fired-cv-intro-en.jpg" data-src="site/video/fired-cv-intro-en.mp4" aria-label="fired.cv in 15 seconds"></video>
-        <video lang="pt" controls muted loop playsinline preload="none" poster="site/video/fired-cv-intro-pt.jpg" data-src="site/video/fired-cv-intro-pt.mp4" aria-label="fired.cv em 15 segundos"></video>
+        <video class="v169" lang="en" controls muted loop playsinline preload="none" poster="site/video/fired-cv-intro-en.jpg" data-src="site/video/fired-cv-intro-en.mp4" aria-label="fired.cv in 15 seconds"></video>
+        <video class="v169" lang="pt" controls muted loop playsinline preload="none" poster="site/video/fired-cv-intro-pt.jpg" data-src="site/video/fired-cv-intro-pt.mp4" aria-label="fired.cv em 15 segundos"></video>
+        <video class="v916" lang="en" controls muted loop playsinline preload="none" poster="site/video/fired-cv-intro-9x16-en.jpg" data-src="site/video/fired-cv-intro-9x16-en.mp4" aria-label="fired.cv in 15 seconds, vertical"></video>
+        <video class="v916" lang="pt" controls muted loop playsinline preload="none" poster="site/video/fired-cv-intro-9x16-pt.jpg" data-src="site/video/fired-cv-intro-9x16-pt.mp4" aria-label="fired.cv em 15 segundos, vertical"></video>
       </div>
     </div>
   </section>

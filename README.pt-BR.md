@@ -15,7 +15,7 @@
 
 <a href="https://sapiensinteticos.com/fired-cv?lang=pt#film"><img src="site/video/fired-cv-intro-pt.jpg" alt="fired.cv em 15 segundos: Demissão pela IA. Currículo pela IA." width="100%"></a>
 
-**[Assiste em 15 segundos](https://sapiensinteticos.com/fired-cv?lang=pt#film)**, com som.
+**[Assiste em 15 segundos](https://sapiensinteticos.com/fired-cv?lang=pt#film)**, com som. Corte vertical pra Reels e TikTok: [fired-cv-intro-9x16-pt.mp4](https://sapiensinteticos.com/fired-cv/site/video/fired-cv-intro-9x16-pt.mp4).
 
 <p>
   <img src="examples/sidebar.png" width="49%" alt="Exemplo de currículo em duas colunas com barra lateral laranja e foto">
