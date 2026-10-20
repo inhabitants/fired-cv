@@ -44,13 +44,17 @@ Then say "build my resume from this file" and drop in your `.docx`, PDF or Linke
 
 ## What it does
 
+<a href="https://sapiensinteticos.com/fired-cv#how-film"><img src="site/video/fired-cv-how-it-works.jpg" alt="fired.cv, how it works: the old Word file goes in, one one-page CV per job comes out" width="100%"></a>
+
+**[How it works, in 55 seconds](https://sapiensinteticos.com/fired-cv#how-film)**: the old Word file in, one page per job out, with the tracker and the three PDF checks. Sound on.
+
 - **Interviews you, or reads what you paste.** One block at a time, never a 40-field form.
 - **Tailors to a job posting** using the posting's own words, only where they're true. It never plants a keyword you can't defend in an interview, and tells you which ones you're missing.
 - **Scales to one CV per job.** Paste ten postings, get ten tailored CVs and an `applications.md` tracker. They lay people off at scale; you apply at scale. The screener on the other side is an AI too.
 - **Fits one page** and tightens in a fixed order instead of shrinking the font.
 - **Reads it like a recruiter** before handing it over: what job is this person obviously for, and what's the first doubt.
 - **Writes the cover letter** if you want one.
-- **Keeps your photo and data on your machine.** No uploads, no online converters.
+- **No upload sites, no online converters.** Your photo goes into the PDF on your machine; only your agent sees what you hand it.
 
 ## Five color themes
 

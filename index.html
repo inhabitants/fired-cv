@@ -250,12 +250,16 @@
   .film{ position:relative; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:var(--paper-2);
          border:1px solid var(--line); box-shadow:0 30px 70px -30px rgba(20,19,16,.35); }
   .film video{ position:absolute; inset:0; width:100%; height:100%; display:block; }
+  /* the 55-second film is narrated: it waits for a click and stays 16:9 on phones */
+  .film.long{ margin-top:40px; }
+  .film-note{ margin:12px 0 0; font:500 13px/1.4 var(--mono); color:var(--muted); }
   /* the vertical cut is for phones; the language switch still hides the other language */
   .film .v916{ display:none; }
   @media (max-width: 640px){
     .film{ aspect-ratio:9/16; }
     .film .v169{ display:none; }
     .film .v916{ display:block; }
+    .film.long{ aspect-ratio:16/9; }
   }
   @keyframes slam2{ 0%{ opacity:0; transform:rotate(9deg) scale(2.2);} 100%{ opacity:.85; transform:rotate(9deg) scale(1);} }
 
@@ -521,10 +525,10 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="track">
-      <span lang="en">One A4 page</span><span lang="en">One CV per job</span><span lang="en">Zero invented numbers</span><span lang="en">No “passionate team player”</span><span lang="en">Your photo never leaves your machine</span><span lang="en">Reads clean to ATS robots</span><span lang="en">Five color themes</span>
-      <span lang="en">One A4 page</span><span lang="en">One CV per job</span><span lang="en">Zero invented numbers</span><span lang="en">No “passionate team player”</span><span lang="en">Your photo never leaves your machine</span><span lang="en">Reads clean to ATS robots</span><span lang="en">Five color themes</span>
-      <span lang="pt">Uma página A4</span><span lang="pt">Um currículo por vaga</span><span lang="pt">Zero número inventado</span><span lang="pt">Nada de “apaixonada por desafios”</span><span lang="pt">Sua foto não sai da sua máquina</span><span lang="pt">O robô do RH lê limpo</span><span lang="pt">Cinco temas de cor</span>
-      <span lang="pt">Uma página A4</span><span lang="pt">Um currículo por vaga</span><span lang="pt">Zero número inventado</span><span lang="pt">Nada de “apaixonada por desafios”</span><span lang="pt">Sua foto não sai da sua máquina</span><span lang="pt">O robô do RH lê limpo</span><span lang="pt">Cinco temas de cor</span>
+      <span lang="en">One A4 page</span><span lang="en">One CV per job</span><span lang="en">Zero invented numbers</span><span lang="en">No “passionate team player”</span><span lang="en">Your photo never hits an upload site</span><span lang="en">Reads clean to ATS robots</span><span lang="en">Five color themes</span>
+      <span lang="en">One A4 page</span><span lang="en">One CV per job</span><span lang="en">Zero invented numbers</span><span lang="en">No “passionate team player”</span><span lang="en">Your photo never hits an upload site</span><span lang="en">Reads clean to ATS robots</span><span lang="en">Five color themes</span>
+      <span lang="pt">Uma página A4</span><span lang="pt">Um currículo por vaga</span><span lang="pt">Zero número inventado</span><span lang="pt">Nada de “apaixonada por desafios”</span><span lang="pt">Sua foto não passa por site de upload</span><span lang="pt">O robô do RH lê limpo</span><span lang="pt">Cinco temas de cor</span>
+      <span lang="pt">Uma página A4</span><span lang="pt">Um currículo por vaga</span><span lang="pt">Zero número inventado</span><span lang="pt">Nada de “apaixonada por desafios”</span><span lang="pt">Sua foto não passa por site de upload</span><span lang="pt">O robô do RH lê limpo</span><span lang="pt">Cinco temas de cor</span>
     </div>
   </div>
 
@@ -618,6 +622,10 @@
           <p lang="pt">Uma página A4 e a leitura de seis segundos que o recrutador vai fazer, antes de você mandar.</p>
         </div>
       </div>
+      <div class="film long reveal" id="how-film">
+        <video controls playsinline preload="none" poster="site/video/fired-cv-how-it-works.jpg" src="site/video/fired-cv-how-it-works.mp4" aria-label="fired.cv, how it works, in 55 seconds"></video>
+      </div>
+      <p class="film-note"><span lang="en">The whole flow in 55 seconds. Sound on.</span><span lang="pt">O fluxo inteiro em 55 segundos, em inglês. Com som.</span></p>
     </div>
   </section>
 
@@ -971,7 +979,8 @@ Content Analyst</pre>
       if (!still) v.play().catch(() => {});
     } else if (!v.paused) v.pause();
   }), { threshold: .4 });
-  document.querySelectorAll('.film video').forEach((v) => fio.observe(v));
+  // The 55-second film is narrated, so it waits for a click instead.
+  document.querySelectorAll('.film:not(.long) video').forEach((v) => fio.observe(v));
 
   // In-page links: with the <base> tag, "#how" would point at /fired-cv/#how and reload.
   document.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => {

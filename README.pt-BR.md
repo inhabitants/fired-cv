@@ -44,13 +44,17 @@ Depois é só dizer "monta meu currículo com esse arquivo" e soltar o `.docx`, 
 
 ## O que ela faz
 
+<a href="https://sapiensinteticos.com/fired-cv?lang=pt#how-film"><img src="site/video/fired-cv-how-it-works.jpg" alt="fired.cv, como funciona: o Word velho entra, sai um currículo de uma página por vaga" width="100%"></a>
+
+**[Como funciona, em 55 segundos](https://sapiensinteticos.com/fired-cv?lang=pt#how-film)** (em inglês): o Word velho entra, sai uma página por vaga, com a planilha e as três conferências do PDF. Com som.
+
 - **Entrevista você, ou lê o que você colar.** Um bloco por vez, nunca um formulário de 40 campos.
 - **Ajusta pra vaga** com as palavras da própria vaga, só onde elas são verdade. Nunca planta palavra-chave que você não sustenta na entrevista, e avisa quais estão faltando.
 - **Escala pra um currículo por vaga.** Cola dez vagas, recebe dez currículos ajustados e uma planilha `applications.md`. Demitem em escala, você se candidata em escala. Do outro lado a triagem também é IA.
 - **Cabe em uma página** e aperta numa ordem fixa em vez de encolher a fonte.
 - **Lê como recrutador** antes de entregar: pra que vaga essa pessoa é óbvia, e qual a primeira dúvida.
 - **Escreve a carta de apresentação** se você quiser.
-- **Sua foto e seus dados ficam na sua máquina.** Sem upload, sem conversor online.
+- **Sem site de upload, sem conversor online.** A foto entra no PDF na sua máquina; só o seu agente vê o que você entrega pra ele.
 
 ## Cinco temas de cor
 
